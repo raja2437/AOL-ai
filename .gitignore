@@ -1,0 +1,8 @@
+node_modules/
+package-lock.json
+__pycache__/
+*.pyc
+.venv/
+*.npz
+*.tif
+.DS_Store
